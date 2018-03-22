@@ -1,3 +1,3 @@
-Willkommen zum DorfbauProjekt wiki!
+# Willkommen zum DorfbauProjekt wiki!
 
 Hier werden bald alle Funktionen des Spieles dokumentiert!
